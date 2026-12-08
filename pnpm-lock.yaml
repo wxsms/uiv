@@ -187,10 +187,10 @@ importers:
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.0
-        version: 10.0.1(eslint@10.16.0(supports-color@7.2.0))
+        version: 10.0.1(eslint@10.16.0)
       '@vitejs/plugin-vue':
         specifier: 6.0.11
-        version: 6.0.11(vite@8.4.0(less@4.9.1(supports-color@7.2.0)))(vue@3.5.46)
+        version: 6.0.11(vite@8.4.0(less@4.9.1))(vue@3.5.46)
       '@vitest/coverage-v8':
         specifier: 5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -202,25 +202,25 @@ importers:
         version: 2.6.0(@vue/compiler-dom@3.5.46)(@vue/server-renderer@3.5.46)(vue@3.5.46)
       axios:
         specifier: 1.21.1
-        version: 1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 1.21.1(debug@4.4.3)
       bootstrap:
         specifier: 3.4.1
         version: 3.4.1
       eslint:
         specifier: 10.16.0
-        version: 10.16.0(supports-color@7.2.0)
+        version: 10.16.0
       eslint-config-prettier:
         specifier: 10.1.9
-        version: 10.1.9(eslint@10.16.0(supports-color@7.2.0))
+        version: 10.1.9(eslint@10.16.0)
       eslint-plugin-html:
         specifier: 8.2.1
         version: 8.2.1
       eslint-plugin-prettier:
         specifier: 5.5.7
-        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@7.2.0)))(eslint@10.16.0(supports-color@7.2.0))(prettier@3.10.1)
+        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0))(eslint@10.16.0)(prettier@3.10.1)
       eslint-plugin-vue:
-        specifier: 10.12.1
-        version: 10.12.1(eslint@10.16.0(supports-color@7.2.0))(vue-eslint-parser@10.4.2(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0))
+        specifier: 10.13.0
+        version: 10.13.0(eslint@10.16.0)(vue-eslint-parser@10.4.2(eslint@10.16.0))
       globals:
         specifier: ^17.7.0
         version: 17.14.0
@@ -229,7 +229,7 @@ importers:
         version: 30.1.3
       less:
         specifier: 4.9.1
-        version: 4.9.1(supports-color@7.2.0)
+        version: 4.9.1
       lodash:
         specifier: 4.18.1
         version: 4.18.1
@@ -238,19 +238,19 @@ importers:
         version: 3.10.1
       vite:
         specifier: 8.4.0
-        version: 8.4.0(less@4.9.1(supports-color@7.2.0))
+        version: 8.4.0(less@4.9.1)
       vitepress:
         specifier: 1.6.4
-        version: 1.6.4(@algolia/client-search@5.56.0)(axios@1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(less@4.9.1(supports-color@7.2.0))(lightningcss@1.33.0)(postcss@8.5.26)(search-insights@2.17.3)
+        version: 1.6.4(@algolia/client-search@5.56.0)(axios@1.21.1(debug@4.4.3))(less@4.9.1)(lightningcss@1.33.0)(postcss@8.5.26)(search-insights@2.17.3)
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.0(less@4.9.1(supports-color@7.2.0)))
+        version: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.0(less@4.9.1))
       vue:
         specifier: 3.5.46
         version: 3.5.46
       vue-eslint-parser:
         specifier: ^10.4.1
-        version: 10.4.2(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 10.4.2(eslint@10.16.0)
       vue-i18n:
         specifier: 11.4.24
         version: 11.4.24(vue@3.5.46)
@@ -1409,14 +1409,14 @@ packages:
       eslint-config-prettier:
         optional: true
 
-  eslint-plugin-vue@10.12.1:
-    resolution: {integrity: sha512-Z5hmchVWq4EEOCn131J2p/uS4hjkrC+goPV5c/YApTY68xTqV3K5IYqD0mYGupDvZ6iYoTSuhSZUoWN+gZIqZQ==}
+  eslint-plugin-vue@10.13.0:
+    resolution: {integrity: sha512-6WJaRHDEhGw+aklA2byYXtlA4Nq6JpZXRfw9OZp8lSGDcNtWcQztNSmJk11/4WyoTj9qL2/gqNZMQPL9t1lbsA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
-      '@stylistic/eslint-plugin': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0
+      '@stylistic/eslint-plugin': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0
       '@typescript-eslint/parser': ^7.0.0 || ^8.0.0
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      vue-eslint-parser: ^10.3.0
+      vue-eslint-parser: ^10.4.2
     peerDependenciesMeta:
       '@stylistic/eslint-plugin':
         optional: true
@@ -1559,10 +1559,6 @@ packages:
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
-
-  has-flag@4.0.0:
-    resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
-    engines: {node: '>=8'}
 
   has-symbols@1.1.0:
     resolution: {integrity: sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ==}
@@ -2091,10 +2087,6 @@ packages:
   superjson@2.2.6:
     resolution: {integrity: sha512-H+ue8Zo4vJmV2nRjpx86P35lzwDT3nItnIsocgumgr0hHMQ+ZGq5vrERg9kJBo5AWGmxZDhzDo+WVIJqkB0cGA==}
     engines: {node: '>=16'}
-
-  supports-color@7.2.0:
-    resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
-    engines: {node: '>=8'}
 
   synckit@0.12.3:
     resolution: {integrity: sha512-U+/AXT6LWsxnj2vz9HeUuPWBNgdWxjyIEjEPdbJARC9txmgPzo2VEdqnFo4hHaNyMPtycyVJrSaQYeQv/PoyyA==}
@@ -2646,17 +2638,17 @@ snapshots:
   '@esbuild/win32-x64@0.21.5':
     optional: true
 
-  '@eslint-community/eslint-utils@4.10.1(eslint@10.16.0(supports-color@7.2.0))':
+  '@eslint-community/eslint-utils@4.10.1(eslint@10.16.0)':
     dependencies:
-      eslint: 10.16.0(supports-color@7.2.0)
+      eslint: 10.16.0
       eslint-visitor-keys: 3.4.3
 
   '@eslint-community/regexpp@4.12.2': {}
 
-  '@eslint/config-array@0.23.7(supports-color@7.2.0)':
+  '@eslint/config-array@0.23.7':
     dependencies:
       '@eslint/object-schema': 3.0.5
-      debug: 4.4.3(supports-color@7.2.0)
+      debug: 4.4.3
       minimatch: 11.0.8
     transitivePeerDependencies:
       - supports-color
@@ -2669,9 +2661,9 @@ snapshots:
     dependencies:
       '@types/json-schema': 7.0.15
 
-  '@eslint/js@10.0.1(eslint@10.16.0(supports-color@7.2.0))':
+  '@eslint/js@10.0.1(eslint@10.16.0)':
     optionalDependencies:
-      eslint: 10.16.0(supports-color@7.2.0)
+      eslint: 10.16.0
 
   '@eslint/object-schema@3.0.5': {}
 
@@ -2953,15 +2945,15 @@ snapshots:
 
   '@ungap/structured-clone@1.3.3': {}
 
-  '@vitejs/plugin-vue@5.2.4(vite@5.4.21(less@4.9.1(supports-color@7.2.0))(lightningcss@1.33.0))(vue@3.5.46)':
+  '@vitejs/plugin-vue@5.2.4(vite@5.4.21(less@4.9.1)(lightningcss@1.33.0))(vue@3.5.46)':
     dependencies:
-      vite: 5.4.21(less@4.9.1(supports-color@7.2.0))(lightningcss@1.33.0)
+      vite: 5.4.21(less@4.9.1)(lightningcss@1.33.0)
       vue: 3.5.46
 
-  '@vitejs/plugin-vue@6.0.11(vite@8.4.0(less@4.9.1(supports-color@7.2.0)))(vue@3.5.46)':
+  '@vitejs/plugin-vue@6.0.11(vite@8.4.0(less@4.9.1))(vue@3.5.46)':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.4.0(less@4.9.1(supports-color@7.2.0))
+      vite: 8.4.0(less@4.9.1)
       vue: 3.5.46
 
   '@vitest/coverage-v8@5.1.2(vitest@5.1.2)':
@@ -2974,7 +2966,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.0(less@4.9.1(supports-color@7.2.0)))
+      vitest: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.0(less@4.9.1))
 
   '@vitest/istanbul-lib-coverage@2.1.1': {}
 
@@ -2982,14 +2974,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 2.1.1
 
-  '@vitest/mocker@5.1.2(vite@8.4.0(less@4.9.1(supports-color@7.2.0)))':
+  '@vitest/mocker@5.1.2(vite@8.4.0(less@4.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.0(less@4.9.1(supports-color@7.2.0))
+      vite: 8.4.0(less@4.9.1)
 
   '@vitest/spy@5.1.2': {}
 
@@ -3087,13 +3079,13 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@vueuse/integrations@12.8.2(axios@1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(focus-trap@7.8.0)':
+  '@vueuse/integrations@12.8.2(axios@1.21.1(debug@4.4.3))(focus-trap@7.8.0)':
     dependencies:
       '@vueuse/core': 12.8.2
       '@vueuse/shared': 12.8.2
       vue: 3.5.46
     optionalDependencies:
-      axios: 1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+      axios: 1.21.1(debug@4.4.3)
       focus-trap: 7.8.0
     transitivePeerDependencies:
       - typescript
@@ -3114,9 +3106,9 @@ snapshots:
 
   acorn@8.18.0: {}
 
-  agent-base@6.0.2(supports-color@7.2.0):
+  agent-base@6.0.2:
     dependencies:
-      debug: 4.4.3(supports-color@7.2.0)
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
@@ -3154,11 +3146,11 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
+  axios@1.21.1(debug@4.4.3):
     dependencies:
-      follow-redirects: 1.16.3(debug@4.4.3(supports-color@7.2.0))
+      follow-redirects: 1.16.3(debug@4.4.3)
       form-data: 4.0.6
-      https-proxy-agent: 5.0.1(supports-color@7.2.0)
+      https-proxy-agent: 5.0.1
       proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
@@ -3242,25 +3234,19 @@ snapshots:
     transitivePeerDependencies:
       - '@noble/hashes'
 
-  debug@2.6.9(supports-color@7.2.0):
+  debug@2.6.9:
     dependencies:
       ms: 2.0.0
-    optionalDependencies:
-      supports-color: 7.2.0
     optional: true
 
-  debug@3.2.7(supports-color@7.2.0):
+  debug@3.2.7:
     dependencies:
       ms: 2.1.3
-    optionalDependencies:
-      supports-color: 7.2.0
     optional: true
 
-  debug@4.4.3(supports-color@7.2.0):
+  debug@4.4.3:
     dependencies:
       ms: 2.1.3
-    optionalDependencies:
-      supports-color: 7.2.0
 
   decimal.js@10.6.0: {}
 
@@ -3365,32 +3351,32 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@7.2.0)):
+  eslint-config-prettier@10.1.9(eslint@10.16.0):
     dependencies:
-      eslint: 10.16.0(supports-color@7.2.0)
+      eslint: 10.16.0
 
   eslint-plugin-html@8.2.1:
     dependencies:
       htmlparser2: 10.1.0
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@7.2.0)))(eslint@10.16.0(supports-color@7.2.0))(prettier@3.10.1):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0))(eslint@10.16.0)(prettier@3.10.1):
     dependencies:
-      eslint: 10.16.0(supports-color@7.2.0)
+      eslint: 10.16.0
       prettier: 3.10.1
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
-      eslint-config-prettier: 10.1.9(eslint@10.16.0(supports-color@7.2.0))
+      eslint-config-prettier: 10.1.9(eslint@10.16.0)
 
-  eslint-plugin-vue@10.12.1(eslint@10.16.0(supports-color@7.2.0))(vue-eslint-parser@10.4.2(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)):
+  eslint-plugin-vue@10.13.0(eslint@10.16.0)(vue-eslint-parser@10.4.2(eslint@10.16.0)):
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@7.2.0))
-      eslint: 10.16.0(supports-color@7.2.0)
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0)
+      eslint: 10.16.0
       natural-compare: 1.4.0
       nth-check: 2.1.1
       postcss-selector-parser: 7.1.8
       semver: 7.8.5
-      vue-eslint-parser: 10.4.2(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)
+      vue-eslint-parser: 10.4.2(eslint@10.16.0)
       xml-name-validator: 5.0.0
 
   eslint-scope@9.1.2:
@@ -3404,11 +3390,11 @@ snapshots:
 
   eslint-visitor-keys@5.0.1: {}
 
-  eslint@10.16.0(supports-color@7.2.0):
+  eslint@10.16.0:
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@7.2.0))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0)
       '@eslint-community/regexpp': 4.12.2
-      '@eslint/config-array': 0.23.7(supports-color@7.2.0)
+      '@eslint/config-array': 0.23.7
       '@eslint/config-helpers': 0.7.0
       '@eslint/core': 1.2.1
       '@eslint/plugin-kit': 0.7.3
@@ -3418,7 +3404,7 @@ snapshots:
       '@types/estree': 1.0.9
       ajv: 6.15.0
       cross-spawn: 7.0.6
-      debug: 4.4.3(supports-color@7.2.0)
+      debug: 4.4.3
       escape-string-regexp: 4.0.0
       eslint-scope: 9.1.2
       eslint-visitor-keys: 5.0.1
@@ -3498,9 +3484,9 @@ snapshots:
     dependencies:
       tabbable: 6.5.0
 
-  follow-redirects@1.16.3(debug@4.4.3(supports-color@7.2.0)):
+  follow-redirects@1.16.3(debug@4.4.3):
     optionalDependencies:
-      debug: 4.4.3(supports-color@7.2.0)
+      debug: 4.4.3
 
   form-data@4.0.6:
     dependencies:
@@ -3548,9 +3534,6 @@ snapshots:
   gopd@1.2.0: {}
 
   graceful-fs@4.2.11:
-    optional: true
-
-  has-flag@4.0.0:
     optional: true
 
   has-symbols@1.1.0: {}
@@ -3606,10 +3589,10 @@ snapshots:
       domutils: 3.2.2
       entities: 7.0.1
 
-  https-proxy-agent@5.0.1(supports-color@7.2.0):
+  https-proxy-agent@5.0.1:
     dependencies:
-      agent-base: 6.0.2(supports-color@7.2.0)
-      debug: 4.4.3(supports-color@7.2.0)
+      agent-base: 6.0.2
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
@@ -3688,7 +3671,7 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  less@4.9.1(supports-color@7.2.0):
+  less@4.9.1:
     dependencies:
       copy-anything: 3.0.5
       parse-node-version: 1.0.1
@@ -3698,7 +3681,7 @@ snapshots:
       make-dir: 5.1.0
       mime: 1.6.0
       needle: 3.5.0
-      probe-image-size: 7.3.0(supports-color@7.2.0)
+      probe-image-size: 7.3.0
       source-map: 0.6.1
     transitivePeerDependencies:
       - supports-color
@@ -3858,9 +3841,9 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  needle@2.9.1(supports-color@7.2.0):
+  needle@2.9.1:
     dependencies:
-      debug: 3.2.7(supports-color@7.2.0)
+      debug: 3.2.7
       iconv-lite: 0.4.24
       sax: 1.6.1
     transitivePeerDependencies:
@@ -3959,11 +3942,11 @@ snapshots:
 
   prettier@3.10.1: {}
 
-  probe-image-size@7.3.0(supports-color@7.2.0):
+  probe-image-size@7.3.0:
     dependencies:
       lodash.merge: 4.6.2
-      needle: 2.9.1(supports-color@7.2.0)
-      stream-parser: 0.3.1(supports-color@7.2.0)
+      needle: 2.9.1
+      stream-parser: 0.3.1
     transitivePeerDependencies:
       - supports-color
     optional: true
@@ -4097,9 +4080,9 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  stream-parser@0.3.1(supports-color@7.2.0):
+  stream-parser@0.3.1:
     dependencies:
-      debug: 2.6.9(supports-color@7.2.0)
+      debug: 2.6.9
     transitivePeerDependencies:
       - supports-color
     optional: true
@@ -4112,11 +4095,6 @@ snapshots:
   superjson@2.2.6:
     dependencies:
       copy-anything: 4.0.5
-
-  supports-color@7.2.0:
-    dependencies:
-      has-flag: 4.0.0
-    optional: true
 
   synckit@0.12.3:
     dependencies:
@@ -4197,17 +4175,17 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite@5.4.21(less@4.9.1(supports-color@7.2.0))(lightningcss@1.33.0):
+  vite@5.4.21(less@4.9.1)(lightningcss@1.33.0):
     dependencies:
       esbuild: 0.21.5
       postcss: 8.5.26
       rollup: 4.62.4
     optionalDependencies:
       fsevents: 2.3.3
-      less: 4.9.1(supports-color@7.2.0)
+      less: 4.9.1
       lightningcss: 1.33.0
 
-  vite@8.4.0(less@4.9.1(supports-color@7.2.0)):
+  vite@8.4.0(less@4.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4216,10 +4194,10 @@ snapshots:
       tinyglobby: 0.2.17
     optionalDependencies:
       fsevents: 2.3.3
-      less: 4.9.1(supports-color@7.2.0)
+      less: 4.9.1
       napi-windows-process-start-time: 0.1.0
 
-  vitepress@1.6.4(@algolia/client-search@5.56.0)(axios@1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(less@4.9.1(supports-color@7.2.0))(lightningcss@1.33.0)(postcss@8.5.26)(search-insights@2.17.3):
+  vitepress@1.6.4(@algolia/client-search@5.56.0)(axios@1.21.1(debug@4.4.3))(less@4.9.1)(lightningcss@1.33.0)(postcss@8.5.26)(search-insights@2.17.3):
     dependencies:
       '@docsearch/css': 3.8.2
       '@docsearch/js': 3.8.2(@algolia/client-search@5.56.0)(search-insights@2.17.3)
@@ -4228,16 +4206,16 @@ snapshots:
       '@shikijs/transformers': 2.5.0
       '@shikijs/types': 2.5.0
       '@types/markdown-it': 14.1.2
-      '@vitejs/plugin-vue': 5.2.4(vite@5.4.21(less@4.9.1(supports-color@7.2.0))(lightningcss@1.33.0))(vue@3.5.46)
+      '@vitejs/plugin-vue': 5.2.4(vite@5.4.21(less@4.9.1)(lightningcss@1.33.0))(vue@3.5.46)
       '@vue/devtools-api': 7.7.10
       '@vue/shared': 3.5.41
       '@vueuse/core': 12.8.2
-      '@vueuse/integrations': 12.8.2(axios@1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(focus-trap@7.8.0)
+      '@vueuse/integrations': 12.8.2(axios@1.21.1(debug@4.4.3))(focus-trap@7.8.0)
       focus-trap: 7.8.0
       mark.js: 8.11.1
       minisearch: 7.2.0
       shiki: 2.5.0
-      vite: 5.4.21(less@4.9.1(supports-color@7.2.0))(lightningcss@1.33.0)
+      vite: 5.4.21(less@4.9.1)(lightningcss@1.33.0)
       vue: 3.5.46
     optionalDependencies:
       postcss: 8.5.26
@@ -4269,10 +4247,10 @@ snapshots:
       - typescript
       - universal-cookie
 
-  vitest@5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.0(less@4.9.1(supports-color@7.2.0))):
+  vitest@5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.0(less@4.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.0(less@4.9.1(supports-color@7.2.0)))
+      '@vitest/mocker': 5.1.2(vite@8.4.0(less@4.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -4283,7 +4261,7 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.0(less@4.9.1(supports-color@7.2.0))
+      vite: 8.4.0(less@4.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@vitest/coverage-v8': 5.1.2(vitest@5.1.2)
@@ -4293,10 +4271,10 @@ snapshots:
 
   vue-component-type-helpers@3.3.9: {}
 
-  vue-eslint-parser@10.4.2(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0):
+  vue-eslint-parser@10.4.2(eslint@10.16.0):
     dependencies:
-      debug: 4.4.3(supports-color@7.2.0)
-      eslint: 10.16.0(supports-color@7.2.0)
+      debug: 4.4.3
+      eslint: 10.16.0
       eslint-scope: 9.1.2
       eslint-visitor-keys: 5.0.1
       espree: 11.2.0
