@@ -45,7 +45,7 @@
     "@vue/compiler-sfc": "3.5.47",
     "@vue/test-utils": "2.6.0",
     "@vitest/coverage-v8": "5.1.2",
-    "axios": "1.21.1",
+    "axios": "1.22.0",
     "bootstrap": "3.4.1",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
