@@ -26,7 +26,7 @@ jobs:
         env:
           VITEPRESS_BASE: /uiv/
       - name: GitHub Pages
-        uses: crazy-max/ghaction-github-pages@v5.0.0
+        uses: crazy-max/ghaction-github-pages@v5.1.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
