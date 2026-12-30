@@ -190,7 +190,7 @@ importers:
         version: 10.0.1(eslint@10.17.0)
       '@vitejs/plugin-vue':
         specifier: 6.1.2
-        version: 6.1.2(vite@8.4.4(less@4.9.1))(vue@3.5.48)
+        version: 6.1.2(vite@8.4.5(less@4.9.1))(vue@3.5.48)
       '@vitest/coverage-v8':
         specifier: 5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -237,14 +237,14 @@ importers:
         specifier: 3.10.3
         version: 3.10.3
       vite:
-        specifier: 8.4.4
-        version: 8.4.4(less@4.9.1)
+        specifier: 8.4.5
+        version: 8.4.5(less@4.9.1)
       vitepress:
         specifier: 1.6.4
         version: 1.6.4(@algolia/client-search@5.56.0)(axios@1.22.0(debug@4.4.3))(less@4.9.1)(lightningcss@1.33.0)(postcss@8.5.26)(search-insights@2.17.3)
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.4(less@4.9.1))
+        version: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.5(less@4.9.1))
       vue:
         specifier: 3.5.48
         version: 3.5.48
@@ -801,9 +801,6 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
-
-  '@rolldown/pluginutils@1.1.1':
-    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
@@ -2187,8 +2184,8 @@ packages:
       terser:
         optional: true
 
-  vite@8.4.4:
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  vite@8.4.5:
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2784,8 +2781,6 @@ snapshots:
   '@rolldown/binding-win32-x64-msvc@1.5.1':
     optional: true
 
-  '@rolldown/pluginutils@1.1.1': {}
-
   '@rolldown/pluginutils@1.1.2': {}
 
   '@rollup/rollup-android-arm-eabi@4.62.4':
@@ -2942,10 +2937,10 @@ snapshots:
       vite: 5.4.21(less@4.9.1)(lightningcss@1.33.0)
       vue: 3.5.48
 
-  '@vitejs/plugin-vue@6.1.2(vite@8.4.4(less@4.9.1))(vue@3.5.48)':
+  '@vitejs/plugin-vue@6.1.2(vite@8.4.5(less@4.9.1))(vue@3.5.48)':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.4(less@4.9.1)
+      vite: 8.4.5(less@4.9.1)
       vue: 3.5.48
 
   '@vitest/coverage-v8@5.1.2(vitest@5.1.2)':
@@ -2958,7 +2953,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.4(less@4.9.1))
+      vitest: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.5(less@4.9.1))
 
   '@vitest/istanbul-lib-coverage@2.1.1': {}
 
@@ -2966,14 +2961,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 2.1.1
 
-  '@vitest/mocker@5.1.2(vite@8.4.4(less@4.9.1))':
+  '@vitest/mocker@5.1.2(vite@8.4.5(less@4.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.4(less@4.9.1)
+      vite: 8.4.5(less@4.9.1)
 
   '@vitest/spy@5.1.2': {}
 
@@ -3960,7 +3955,7 @@ snapshots:
   rolldown@1.5.1:
     dependencies:
       '@oxc-project/types': 0.163.0
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.5.1
       '@rolldown/binding-android-arm64': 1.5.1
@@ -4164,7 +4159,7 @@ snapshots:
       less: 4.9.1
       lightningcss: 1.33.0
 
-  vite@8.4.4(less@4.9.1):
+  vite@8.4.5(less@4.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4226,10 +4221,10 @@ snapshots:
       - typescript
       - universal-cookie
 
-  vitest@5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.4(less@4.9.1)):
+  vitest@5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(vite@8.4.5(less@4.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.4(less@4.9.1))
+      '@vitest/mocker': 5.1.2(vite@8.4.5(less@4.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -4240,7 +4235,7 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.4(less@4.9.1)
+      vite: 8.4.5(less@4.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@vitest/coverage-v8': 5.1.2(vitest@5.1.2)
