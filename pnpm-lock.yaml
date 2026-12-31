@@ -219,8 +219,8 @@ importers:
         specifier: 5.5.7
         version: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0))(eslint@10.17.0)(prettier@3.10.3)
       eslint-plugin-vue:
-        specifier: 10.13.0
-        version: 10.13.0(eslint@10.17.0)(vue-eslint-parser@10.5.1(eslint@10.17.0))
+        specifier: 10.14.0
+        version: 10.14.0(eslint@10.17.0)(vue-eslint-parser@10.5.1(eslint@10.17.0))
       globals:
         specifier: ^17.7.0
         version: 17.15.1
@@ -1406,14 +1406,14 @@ packages:
       eslint-config-prettier:
         optional: true
 
-  eslint-plugin-vue@10.13.0:
-    resolution: {integrity: sha512-6WJaRHDEhGw+aklA2byYXtlA4Nq6JpZXRfw9OZp8lSGDcNtWcQztNSmJk11/4WyoTj9qL2/gqNZMQPL9t1lbsA==}
+  eslint-plugin-vue@10.14.0:
+    resolution: {integrity: sha512-TrP66gJuQh9IBL0QN0xV7uL/joJJosPgwo4NV5unyL9cjIJObis65NB3uDy14R+jSdh+Eyz+BsConeJCyE3zjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@stylistic/eslint-plugin': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0
       '@typescript-eslint/parser': ^7.0.0 || ^8.0.0
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      vue-eslint-parser: ^10.4.2
+      vue-eslint-parser: ^10.5.1
     peerDependenciesMeta:
       '@stylistic/eslint-plugin':
         optional: true
@@ -3354,7 +3354,7 @@ snapshots:
     optionalDependencies:
       eslint-config-prettier: 10.2.0(eslint@10.17.0)
 
-  eslint-plugin-vue@10.13.0(eslint@10.17.0)(vue-eslint-parser@10.5.1(eslint@10.17.0)):
+  eslint-plugin-vue@10.14.0(eslint@10.17.0)(vue-eslint-parser@10.5.1(eslint@10.17.0)):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0)
       eslint: 10.17.0
