@@ -62,7 +62,7 @@
     "vitest": "5.1.2",
     "vue": "3.5.48",
     "vue-eslint-parser": "^10.4.1",
-    "vue-i18n": "11.5.3"
+    "vue-i18n": "11.6.0"
   },
   "peerDependencies": {
     "vue": "^3"
